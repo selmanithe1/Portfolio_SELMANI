@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robot Autonome ROS2 | Mohamed SELMANI</title>
+    <meta name="description"
+        content="Robot mobile autonome avec ROS2, navigation SLAM et LIDAR pour résolution de labyrinthes.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles/portfolio.css">
+</head>
+
+<body>
+    <div class="bg-grid"></div>
+    <div class="bg-gradient"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="../portfolio_mohamed_selmani.html" class="logo">M.SELMANI</a>
+                <ul class="nav-links">
+                    <li><a href="../portfolio_mohamed_selmani.html#skills">Skills</a></li>
+                    <li><a href="../portfolio_mohamed_selmani.html#projects">Projets</a></li>
+                    <li><a href="../portfolio_mohamed_selmani.html#certifications">Certifications</a></li>
+                    <li><a href="../portfolio_mohamed_selmani.html#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="project-hero-content">
+                <a href="../portfolio_mohamed_selmani.html#projects" class="back-link">← Retour aux projets</a>
+                <h1>Robot Mobile Autonome ROS2</h1>
+                <p class="subtitle">Navigation SLAM & Résolution de Labyrinthes</p>
+                <div class="project-tech">
+                    <span class="tech-badge">ROS2</span>
+                    <span class="tech-badge">Python</span>
+                    <span class="tech-badge">LIDAR</span>
+                    <span class="tech-badge">SLAM</span>
+                    <span class="tech-badge">Navigation</span>
+                    <span class="tech-badge">Gazebo</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Overview -->
+    <section>
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card fade-in">
+                    <h3>🎯 Objectif</h3>
+                    <p>Développer un robot mobile capable de naviguer de manière autonome dans un environnement inconnu
+                        (labyrinthe) en utilisant l'algorithme de suivi de mur gauche.</p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>🏆 Contexte</h3>
+                    <p>Projet réalisé dans le cadre du Makeathon Morocco 4.0 sur la robotique mobile autonome avec LIDAR
+                        et système SLAM.</p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>🤖 Plateforme</h3>
+                    <p>Robot LIMO équipé d'un capteur LIDAR 2D pour la détection d'obstacles et la cartographie temps
+                        réel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Galerie du Projet</h2>
+            <p class="section-subtitle fade-in">Robot et compétition Makeathon</p>
+
+            <div class="gallery">
+                <div class="gallery-item fade-in" data-lightbox>
+                    <img src="../Robot autonome/Mekahakton 4.0/MECAHAKTON.jpeg" alt="Équipe Makeathon 4.0">
+                </div>
+                <div class="gallery-item fade-in" data-lightbox>
+                    <img src="../Robot autonome/Mekahakton 4.0/ROBOT MOBILE.jpeg" alt="Robot mobile autonome">
+                </div>
+                <div class="gallery-item fade-in" data-lightbox>
+                    <img src="../Robot autonome/Mekahakton 4.0/LABYRITH.jpeg" alt="Labyrinthe de test">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Demos -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Démonstrations Vidéo</h2>
+
+            <div class="info-grid" style="margin-bottom: 2rem;">
+                <div class="info-card fade-in">
+                    <h3>🎮 Mode Autonome</h3>
+                    <p>Navigation automatique dans le labyrinthe avec algorithme de suivi de mur.</p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>🕹️ Mode Manuel</h3>
+                    <p>Contrôle du robot via joystick pour tests et calibration.</p>
+                </div>
+            </div>
+
+            <div class="video-container fade-in">
+                <video controls>
+                    <source src="../Robot autonome/Projet limo/Video manup autonome (1).mp4" type="video/mp4">
+                    Votre navigateur ne supporte pas la lecture vidéo.
+                </video>
+            </div>
+
+            <div style="text-align: center; margin-top: 2rem;">
+                <h3 style="color: var(--accent-cyan); margin-bottom: 1rem;">Mode Joystick</h3>
+            </div>
+            <div class="video-container fade-in">
+                <video controls>
+                    <source src="../Robot autonome/Projet limo/video manup joystick (1).mp4" type="video/mp4">
+                    Votre navigateur ne supporte pas la lecture vidéo.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Specifications -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Spécifications Techniques</h2>
+
+            <table class="specs-table fade-in">
+                <thead>
+                    <tr>
+                        <th>Caractéristique</th>
+                        <th>Spécification</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Plateforme</td>
+                        <td>Robot LIMO (AgileX Robotics)</td>
+                    </tr>
+                    <tr>
+                        <td>Framework</td>
+                        <td>ROS2 Humble</td>
+                    </tr>
+                    <tr>
+                        <td>Capteur principal</td>
+                        <td>LIDAR 2D 360°</td>
+                    </tr>
+                    <tr>
+                        <td>Algorithme navigation</td>
+                        <td>Wall Following (Left-Hand Rule)</td>
+                    </tr>
+                    <tr>
+                        <td>SLAM</td>
+                        <td>Cartographer / Hector SLAM</td>
+                    </tr>
+                    <tr>
+                        <td>Langage</td>
+                        <td>Python 3</td>
+                    </tr>
+                    <tr>
+                        <td>Simulation</td>
+                        <td>Gazebo</td>
+                    </tr>
+                    <tr>
+                        <td>OS embarqué</td>
+                        <td>Ubuntu 22.04</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Architecture -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Architecture ROS2</h2>
+
+            <div class="info-grid">
+                <div class="info-card fade-in">
+                    <h3>📡 Nodes ROS2</h3>
+                    <p>
+                        • <strong>lidar_node</strong> - Acquisition données LIDAR<br>
+                        • <strong>wall_follower</strong> - Logique de navigation<br>
+                        • <strong>cmd_vel_publisher</strong> - Commandes vélocité<br>
+                        • <strong>slam_node</strong> - Cartographie temps réel
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>📨 Topics</h3>
+                    <p>
+                        • <strong>/scan</strong> - Données LIDAR LaserScan<br>
+                        • <strong>/cmd_vel</strong> - Commandes Twist<br>
+                        • <strong>/odom</strong> - Odométrie robot<br>
+                        • <strong>/map</strong> - Carte générée
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>🧮 Algorithme Wall Following</h3>
+                    <p>
+                        1. Lecture distances LIDAR (gauche, avant, droite)<br>
+                        2. Calcul erreur par rapport distance cible<br>
+                        3. Correcteur PID pour angular velocity<br>
+                        4. Publication commande /cmd_vel
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>🗺️ SLAM</h3>
+                    <p>
+                        Simultaneous Localization and Mapping permet au robot de construire une carte de l'environnement
+                        tout en se localisant dedans. Utilisation de Cartographer pour fusion données LIDAR + odométrie.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documentation -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Documentation</h2>
+            <p class="section-subtitle fade-in">Rapport technique complet</p>
+
+            <div style="text-align: center;" class="fade-in">
+                <a href="../Robot autonome/Projet limo/ROS2 SELMANI MOHAMED REPPORT.pdf" class="btn btn-primary"
+                    target="_blank" download>
+                    📄 Télécharger le Rapport ROS2 (PDF)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Certifications Associées</h2>
+
+            <div class="certifications-grid">
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">🤖</div>
+                    <h3>Autonomous Mobile Robotics</h3>
+                    <p class="issuer">Morocco 4.0 - INOYAD</p>
+                    <p class="date">2023</p>
+                </div>
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">🎓</div>
+                    <h3>C Programming</h3>
+                    <p class="issuer">UC Santa Cruz - Coursera</p>
+                    <p class="date">Décembre 2023</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Mohamed SELMANI | Ingénieur Robotique & Systèmes Embarqués</p>
+        </div>
+    </footer>
+
+    <script src="../scripts/portfolio.js"></script>
+</body>
+
+</html>

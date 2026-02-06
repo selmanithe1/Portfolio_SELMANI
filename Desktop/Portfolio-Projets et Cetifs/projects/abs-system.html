@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Système ABS | Mohamed SELMANI</title>
+    <meta name="description"
+        content="Modélisation et simulation d'un système de freinage antiblocage ABS avec MATLAB/Simulink.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles/portfolio.css">
+</head>
+
+<body>
+    <div class="bg-grid"></div>
+    <div class="bg-gradient"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="../portfolio_mohamed_selmani.html" class="logo">M.SELMANI</a>
+                <ul class="nav-links">
+                    <li><a href="../portfolio_mohamed_selmani.html#skills">Skills</a></li>
+                    <li><a href="../portfolio_mohamed_selmani.html#projects">Projets</a></li>
+                    <li><a href="../portfolio_mohamed_selmani.html#certifications">Certifications</a></li>
+                    <li><a href="../portfolio_mohamed_selmani.html#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="project-hero-content">
+                <a href="../portfolio_mohamed_selmani.html#projects" class="back-link">← Retour aux projets</a>
+                <h1>Système ABS Intelligent</h1>
+                <p class="subtitle">Modélisation & Simulation Model-Based</p>
+                <div class="project-tech">
+                    <span class="tech-badge">MATLAB</span>
+                    <span class="tech-badge">Simulink</span>
+                    <span class="tech-badge">Model-Based Design</span>
+                    <span class="tech-badge">C Code Gen</span>
+                    <span class="tech-badge">Contrôle</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Overview -->
+    <section>
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card fade-in">
+                    <h3>🎯 Objectif</h3>
+                    <p>Développer un modèle complet de système de freinage antiblocage (ABS) en utilisant l'approche
+                        Model-Based Design avec MATLAB/Simulink.</p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>🔬 Méthodologie</h3>
+                    <p>Modélisation physique du véhicule et du système de freinage, conception d'algorithme de contrôle,
+                        simulation HIL, et génération automatique de code C.</p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>🎓 Contexte</h3>
+                    <p>Projet académique réalisé dans le cadre de la formation en ingénierie des systèmes automatiques
+                        et embarqués.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABS Theory -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Principe de l'ABS</h2>
+
+            <div class="info-grid">
+                <div class="info-card fade-in">
+                    <h3>⚡ Problème</h3>
+                    <p>
+                        Lors d'un freinage intense, les roues peuvent se bloquer, causant:<br>
+                        • Perte de contrôle directionnel<br>
+                        • Augmentation de la distance de freinage<br>
+                        • Usure inégale des pneus
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>💡 Solution ABS</h3>
+                    <p>
+                        Le système ABS module la pression de freinage pour:<br>
+                        • Maintenir un glissement optimal (10-20%)<br>
+                        • Préserver le contrôle du véhicule<br>
+                        • Optimiser l'adhérence pneu-route
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>📊 Coefficient de glissement</h3>
+                    <p>
+                        λ = (V_véhicule - V_roue) / V_véhicule<br><br>
+                        λ = 0 : Roue libre (pas de freinage)<br>
+                        λ = 1 : Roue bloquée<br>
+                        λ_optimal ≈ 0.15-0.20
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Specifications -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Modèle Simulink</h2>
+
+            <table class="specs-table fade-in">
+                <thead>
+                    <tr>
+                        <th>Composant</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Modèle véhicule</td>
+                        <td>Dynamique longitudinale 1/4 véhicule</td>
+                    </tr>
+                    <tr>
+                        <td>Modèle pneu</td>
+                        <td>Formule de Pacejka (Magic Formula)</td>
+                    </tr>
+                    <tr>
+                        <td>Système hydraulique</td>
+                        <td>Modulateur de pression (valves PWM)</td>
+                    </tr>
+                    <tr>
+                        <td>Capteurs</td>
+                        <td>Capteurs de vitesse roue (encodeurs)</td>
+                    </tr>
+                    <tr>
+                        <td>Contrôleur</td>
+                        <td>Régulation du glissement par logique seuil</td>
+                    </tr>
+                    <tr>
+                        <td>Algorithme</td>
+                        <td>State machine (Build-Hold-Release)</td>
+                    </tr>
+                    <tr>
+                        <td>Code généré</td>
+                        <td>C embarqué compatible AUTOSAR</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Model Architecture -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Architecture du Modèle</h2>
+
+            <div class="info-grid">
+                <div class="info-card fade-in">
+                    <h3>🚗 Plant Model (Véhicule)</h3>
+                    <p>
+                        • Masse véhicule : 1500 kg<br>
+                        • Rayon roue : 0.3 m<br>
+                        • Inertie roue : 0.5 kg.m²<br>
+                        • Coefficient aérodynamique
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>🔧 Actuator Model</h3>
+                    <p>
+                        • Pression max freinage : 10 MPa<br>
+                        • Temps réponse valve : 10 ms<br>
+                        • Fréquence modulation : 10-15 Hz<br>
+                        • Dynamique hydraulique 1er ordre
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>📡 Sensor Model</h3>
+                    <p>
+                        • Résolution encodeur : 48 impulsions/tour<br>
+                        • Bruit de mesure : ±2%<br>
+                        • Délai acquisition : 5 ms<br>
+                        • Filtrage numérique
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>🎮 Controller</h3>
+                    <p>
+                        • Calcul glissement temps réel<br>
+                        • Machine d'état 3 phases<br>
+                        • Seuils adaptatifs<br>
+                        • Anti-windup
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Résultats de Simulation</h2>
+
+            <div class="info-grid">
+                <div class="info-card fade-in">
+                    <h3>📉 Sans ABS</h3>
+                    <p>
+                        • Distance freinage (100→0 km/h) : 52 m<br>
+                        • Blocage des roues : Oui<br>
+                        • Contrôle directionnel : Perdu<br>
+                        • Temps de freinage : 3.8 s
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>📈 Avec ABS</h3>
+                    <p>
+                        • Distance freinage (100→0 km/h) : 42 m<br>
+                        • Blocage des roues : Non<br>
+                        • Contrôle directionnel : Maintenu<br>
+                        • Temps de freinage : 3.1 s
+                    </p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 2rem;">
+                <p style="color: var(--accent-green); font-size: 1.5rem; font-weight: 700;">
+                    ✓ Réduction distance freinage : ~20%
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documentation -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Documentation</h2>
+            <p class="section-subtitle fade-in">Portfolio technique complet du projet</p>
+
+            <div style="text-align: center;" class="fade-in">
+                <a href="../Projet ABS/Portfolio ABS project.pdf" class="btn btn-primary" target="_blank" download>
+                    📄 Télécharger le Portfolio ABS (PDF)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certification -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Certification Associée</h2>
+
+            <div class="certifications-grid" style="max-width: 400px; margin: 0 auto;">
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">📊</div>
+                    <h3>Simulink Onramp</h3>
+                    <p class="issuer">MathWorks</p>
+                    <p class="date">Décembre 2023</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Mohamed SELMANI | Ingénieur Robotique & Systèmes Embarqués</p>
+        </div>
+    </footer>
+
+    <script src="../scripts/portfolio.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PFE Piézoélectrique | Mohamed SELMANI</title>
+    <meta name="description"
+        content="Projet de fin d'études sur la récupération d'énergie piézoélectrique pour applications IoT.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../styles/portfolio.css">
+</head>
+
+<body>
+    <div class="bg-grid"></div>
+    <div class="bg-gradient"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="../portfolio_mohamed_selmani.html" class="logo">M.SELMANI</a>
+                <ul class="nav-links">
+                    <li><a href="../portfolio_mohamed_selmani.html#skills">Skills</a></li>
+                    <li><a href="../portfolio_mohamed_selmani.html#projects">Projets</a></li>
+                    <li><a href="../portfolio_mohamed_selmani.html#certifications">Certifications</a></li>
+                    <li><a href="../portfolio_mohamed_selmani.html#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <span></span><span></span><span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="project-hero-content">
+                <a href="../portfolio_mohamed_selmani.html#projects" class="back-link">← Retour aux projets</a>
+                <h1>Récupération d'Énergie Piézoélectrique</h1>
+                <p class="subtitle">Projet de Fin d'Études</p>
+                <div class="project-tech">
+                    <span class="tech-badge">Energy Harvesting</span>
+                    <span class="tech-badge">Piézoélectrique</span>
+                    <span class="tech-badge">IoT</span>
+                    <span class="tech-badge">Électronique</span>
+                    <span class="tech-badge">Low Power</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Overview -->
+    <section>
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card fade-in">
+                    <h3>🎯 Objectif</h3>
+                    <p>Concevoir et réaliser un système de récupération d'énergie vibratoire utilisant des matériaux
+                        piézoélectriques pour alimenter des capteurs IoT autonomes.</p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>💡 Innovation</h3>
+                    <p>Solution d'alimentation autonome sans batterie pour applications industrielles (maintenance
+                        prédictive, monitoring) et environnementales.</p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>🎓 Contexte</h3>
+                    <p>Projet de Fin d'Études (PFE) pour l'obtention du diplôme d'ingénieur, soutenu devant jury
+                        académique.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Theory -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Principe Piézoélectrique</h2>
+
+            <div class="info-grid">
+                <div class="info-card fade-in">
+                    <h3>⚡ Effet Piézoélectrique</h3>
+                    <p>
+                        Certains cristaux génèrent une tension électrique lorsqu'ils sont soumis à une contrainte
+                        mécanique. Cet effet est réversible.<br><br>
+                        <strong>Direct:</strong> Contrainte → Électricité<br>
+                        <strong>Inverse:</strong> Électricité → Déformation
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>🔋 Energy Harvesting</h3>
+                    <p>
+                        Récupération de l'énergie ambiante (vibrations, mouvements) pour alimenter des dispositifs
+                        électroniques basse consommation sans source d'alimentation externe.
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>📡 Applications IoT</h3>
+                    <p>
+                        • Capteurs sans fil autonomes<br>
+                        • Monitoring industriel<br>
+                        • Wearables<br>
+                        • Smart buildings<br>
+                        • Instrumentation embarquée
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Specifications -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Système Développé</h2>
+
+            <table class="specs-table fade-in">
+                <thead>
+                    <tr>
+                        <th>Composant</th>
+                        <th>Spécification</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Transducteur</td>
+                        <td>Céramique PZT (Lead Zirconate Titanate)</td>
+                    </tr>
+                    <tr>
+                        <td>Configuration</td>
+                        <td>Poutre cantilever avec masse sismique</td>
+                    </tr>
+                    <tr>
+                        <td>Fréquence résonance</td>
+                        <td>~50 Hz (optimisée pour vibrations industrielles)</td>
+                    </tr>
+                    <tr>
+                        <td>Puissance générée</td>
+                        <td>0.5 - 5 mW (selon excitation)</td>
+                    </tr>
+                    <tr>
+                        <td>Circuit conditionnement</td>
+                        <td>Rectifieur + Régulateur LDO</td>
+                    </tr>
+                    <tr>
+                        <td>Stockage énergie</td>
+                        <td>Supercondensateur 0.1F</td>
+                    </tr>
+                    <tr>
+                        <td>Charge alimentée</td>
+                        <td>Capteur température + émetteur RF</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Architecture -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Architecture Système</h2>
+
+            <div class="info-grid">
+                <div class="info-card fade-in">
+                    <h3>🔩 Partie Mécanique</h3>
+                    <p>
+                        • Poutre vibrante en acier inox<br>
+                        • Éléments PZT collés<br>
+                        • Masse d'ajustement fréquence<br>
+                        • Boîtier protection IP65
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>⚡ Électronique de puissance</h3>
+                    <p>
+                        • Pont redresseur complet<br>
+                        • Circuit d'adaptation impédance<br>
+                        • MPPT (Maximum Power Point Tracking)<br>
+                        • Protection surtension
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>🔋 Gestion énergie</h3>
+                    <p>
+                        • Supercondensateur buffer<br>
+                        • Régulateur DC-DC haute efficacité<br>
+                        • Power Management IC<br>
+                        • Mode veille ultra-basse conso
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>📡 Application IoT</h3>
+                    <p>
+                        • Microcontrôleur ultra-low power<br>
+                        • Capteur température numérique<br>
+                        • Module RF 868 MHz<br>
+                        • Protocole LoRa
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Résultats Obtenus</h2>
+
+            <div class="info-grid">
+                <div class="info-card fade-in">
+                    <h3>📊 Performance énergétique</h3>
+                    <p>
+                        • Puissance max : 3.2 mW @ 50 Hz<br>
+                        • Efficacité conversion : 68%<br>
+                        • Tension sortie : 3.3V régulée<br>
+                        • Courant disponible : ~1 mA continu
+                    </p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>✅ Validation</h3>
+                    <p>
+                        • Transmission données toutes les 30s<br>
+                        • Fonctionnement continu validé<br>
+                        • Tests sur banc vibratoire<br>
+                        • Prototype fonctionnel démontré
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documentation -->
+    <section>
+        <div class="container">
+            <h2 class="section-title fade-in">Documentation</h2>
+            <p class="section-subtitle fade-in">Rapport de PFE et présentation de soutenance</p>
+
+            <div style="text-align: center;" class="fade-in">
+                <a href="../Piezoelectric PFE/SELMANI MOHAMED-PFE VF (1) (3).pdf" class="btn btn-primary"
+                    target="_blank" download>
+                    📄 Télécharger le Rapport PFE (PDF)
+                </a>
+                <br><br>
+                <a href="../Piezoelectric PFE/Présentation_PFE_VF.pptx" class="btn btn-secondary" target="_blank"
+                    download>
+                    📊 Télécharger la Présentation (PPTX)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Mohamed SELMANI | Ingénieur Robotique & Systèmes Embarqués</p>
+        </div>
+    </footer>
+
+    <script src="../scripts/portfolio.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,15 @@
+# Large video files (too big for GitHub)
+VIDEO_IHM_TESCA(1).mp4
+VIDEO_IHM_TESCA.mp4
+
+# Apple HEIC files (not web compatible anyway)
+*.HEIC
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# CATPart files (CATIA)
+*.CATPart
+*.CATProduct
