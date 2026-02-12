@@ -1,0 +1,77 @@
+/* Logo Styles */
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 900;
+    text-decoration: none;
+    color: var(--text-primary);
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    letter-spacing: 2px;
+}
+
+.logo-text {
+    position: relative;
+    z-index: 1;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 193, 7, 0.1);
+    border: 1px solid var(--accent-cyan);
+    border-radius: 4px;
+    /* Slightly rounded corners for tech feel */
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(255, 193, 7, 0.2);
+}
+
+.logo-icon::before {
+    content: '';
+    position: absolute;
+    width: 120%;
+    height: 2px;
+    background: var(--accent-cyan);
+    top: 50%;
+    left: -10%;
+    transform: rotate(45deg);
+    box-shadow: 0 0 5px var(--accent-cyan);
+}
+
+.logo-icon::after {
+    content: 'MS';
+    font-size: 1.2rem;
+    font-weight: 900;
+    color: var(--accent-cyan);
+    z-index: 2;
+    text-shadow: 0 0 5px rgba(255, 193, 7, 0.8);
+}
+
+/* Circuit trace details - purely CSS */
+.logo-trace {
+    position: absolute;
+    background: var(--accent-cyan);
+    opacity: 0.6;
+}
+
+.trace-1 {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    top: 5px;
+    left: 5px;
+    box-shadow: 0 0 4px var(--accent-cyan);
+}
+
+.trace-2 {
+    width: 2px;
+    height: 15px;
+    top: 5px;
+    left: 8px;
+}
